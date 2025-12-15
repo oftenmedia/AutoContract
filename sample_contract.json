@@ -1,0 +1,32 @@
+{
+  "seller": {
+    "full_name": "Popescu Mihai",
+    "address": "Str. Lalelelor 10, București",
+    "id_series": "RX",
+    "id_number": "123456",
+    "cnp": "1800101123456",
+    "phone": "+40 712 345 678"
+  },
+  "buyer": {
+    "full_name": "Ionescu Ana",
+    "address": "Bd. Unirii 22, Cluj-Napoca",
+    "id_series": "AB",
+    "id_number": "987654",
+    "cnp": "2821212987654",
+    "phone": "+40 723 987 654"
+  },
+  "vehicle": {
+    "make": "Dacia",
+    "model": "Duster",
+    "year": 2021,
+    "vin": "UU1XXXXXXXXXXXXX",
+    "registration_number": "CJ-01-ABC",
+    "mileage": 45500
+  },
+  "price": 15500,
+  "currency": "EUR",
+  "payment_method": "transfer bancar",
+  "contract_date": "2024-11-15",
+  "location": "Cluj-Napoca",
+  "additional_terms": "Părțile convin ca eventualele taxe de înmatriculare să fie suportate de cumpărător."
+}
